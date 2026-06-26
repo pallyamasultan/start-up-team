@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StartVibe - Building better experiences for humans. Your trusted startup portfolio.">
+    <title>StartVibe - Startup Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Mengamankan jarak scroll agar navbar tidak menutupi judul section */
+        html {
+            scroll-padding-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">Start<span>Vibe</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#team">Team</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-nav">Contact Us</a>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-content">
+            <h1>Crafting Exceptional <br> <span class="highlight">Digital Products.</span></h1>
+            <p>We build scalable web and mobile applications with cutting-edge technologies. Empowering your brand to reach its absolute full potential.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Lihat Portofolio</a>
+                <a href="#about" class="btn btn-secondary">Tentang Kami</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon">🤖</div>
+                <h3>Human-centered AI</h3>
+                <p>Design with real user needs, not just model capabilities.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🛡️</div>
+                <h3>Trust & transparency</h3>
+                <p>Build confidence with explainability, controls, and clear feedback.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">✨</div>
+                <h3>Beyond chat</h3>
+                <p>Go past the text box. Create experiences that guide and delight.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="padding-top: 100px; padding-bottom: 50px;">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2>Tentang <span class="highlight">Startup Kami</span></h2>
+            <p class="section-subtitle">Misi dan visi kami dalam membangun masa depan digital yang lebih baik.</p>
+        </div>
+        <div class="vision-mission">
+            <div class="vm-card">
+                <h3>Visi Kami</h3>
+                <p>Menjadi pemimpin global dalam menghadirkan pengalaman digital yang cerdas, intuitif, dan berdampak positif bagi kehidupan manusia.</p>
+            </div>
+            <div class="vm-card">
+                <h3>Misi Kami</h3>
+                <p>Mengintegrasikan teknologi mutakhir dengan desain yang berpusat pada manusia untuk memecahkan masalah kompleks dengan cara yang elegan dan mudah digunakan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" style="padding-top: 100px; padding-bottom: 50px;">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <h2>Karya & <span class="highlight">Spesialisasi Kami</span></h2>
+            <p class="section-subtitle">Eksplorasi inovasi digital yang telah kami kembangkan untuk klien global.</p>
+        </div>
+        <div class="projects-grid" style="padding-top: 20px;">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="FinTrack App" class="project-img">
+                </div>
+                <div class="project-content">
+                    <span class="project-badge">Aplikasi Mobile (Flutter)</span>
+                    <h3 class="project-title">FinTrack: Finance Manager</h3>
+                    <p class="project-desc">Aplikasi mobile pintar untuk melacak keuangan pribadi dengan analisis AI untuk memprediksi pengeluaran bulanan.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">Flutter</span>
+                        <span class="tech-item">Dart</span>
+                        <span class="tech-item">Firebase</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="HealthSync Dashboard" class="project-img">
+                </div>
+                <div class="project-content">
+                    <span class="project-badge">Website Development</span>
+                    <h3 class="project-title">HealthSync Dashboard</h3>
+                    <p class="project-desc">Sistem manajemen pasien berbasis web untuk klinik modern, dilengkapi dengan fitur telemedisin terintegrasi.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">React.js</span>
+                        <span class="tech-item">Node.js</span>
+                        <span class="tech-item">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="EcoShop Redesign" class="project-img">
+                </div>
+                <div class="project-content">
+                    <span class="project-badge">UI/UX Design</span>
+                    <h3 class="project-title">EcoShop Redesign</h3>
+                    <p class="project-desc">Redesign menyeluruh pengalaman pengguna (UX) untuk platform e-commerce ramah lingkungan yang meningkatkan konversi 40%.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">Figma</span>
+                        <span class="tech-item">Prototyping</span>
+                        <span class="tech-item">User Testing</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1618477247222-ac60c6218780?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="TravelMate App" class="project-img">
+                </div>
+                <div class="project-content">
+                    <span class="project-badge">Aplikasi Mobile (Flutter)</span>
+                    <h3 class="project-title">TravelMate Companion</h3>
+                    <p class="project-desc">Aplikasi sosial bagi para pelancong untuk menemukan teman seperjalanan dan membagikan rute wisata tersembunyi.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">Flutter</span>
+                        <span class="tech-item">Google Maps API</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="NexCorp Landing Page" class="project-img">
+                </div>
+                <div class="project-content">
+                    <span class="project-badge">Website Development</span>
+                    <h3 class="project-title">NexCorp Corporate Site</h3>
+                    <p class="project-desc">Website korporat ultra-cepat dengan animasi 3D interaktif untuk perusahaan teknologi enterprise berskala besar.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">Next.js</span>
+                        <span class="tech-item">Three.js</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card">
+                <div class="project-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Crypto App UI" class="project-img">
+                </div>
+                <div class="project-content">
+                    <span class="project-badge">UI/UX Design</span>
+                    <h3 class="project-title">KoinBase Dashboard UI</h3>
+                    <p class="project-desc">Sistem desain modern dan arsitektur informasi untuk aplikasi trading mata uang kripto yang aman dan super intuitif.</p>
+                    <div class="tech-stack">
+                        <span class="tech-item">Figma</span>
+                        <span class="tech-item">Design System</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" style="padding-top: 80px;">
+        <h2>Seluruh Tim Kami</h2>
+        <p class="section-subtitle">Orang-orang hebat di balik inovasi kami.</p>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Profile Saya">
+                <div class="team-info">
+                    <h3>Osewa Pallyama</h3>
+                    <p>Frontend Mobile & Web Dev</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Reno Hidayat">
+                <div class="team-info">
+                    <h3>Reno Hidayat</h3>
+                    <p>Fullstack Dev (Backend)</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Kristi">
+                <div class="team-info">
+                    <h3>Kristi</h3>
+                    <p>Social Media</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Evan">
+                <div class="team-info">
+                    <h3>Evan</h3>
+                    <p>Video</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Andrew">
+                <div class="team-info">
+                    <h3>Andrew</h3>
+                    <p>Website Design</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Marcos">
+                <div class="team-info">
+                    <h3>Marcos</h3>
+                    <p>Photography</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="padding-top: 100px;">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <h2>Hubungi <span class="highlight">Kami</span></h2>
+            <p class="section-subtitle">Mari diskusikan visi masa depan Anda bersama tim pakar kami.</p>
+        </div>
+        <div class="contact-container" style="padding-top: 20px;">
+            <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Pesan berhasil dikirim! (Ini adalah demo UI)');">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" class="form-control" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="nama@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan Anda</label>
+                    <textarea id="message" class="form-control" placeholder="Ceritakan tentang proyek Anda..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Start<span>Vibe</span></div>
+            <p>&copy; 2026 StartVibe Startup. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
